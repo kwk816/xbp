@@ -52,3 +52,144 @@ span.blackback{
     color: #efefef;
 }
 
+/* ========== travel project report ========== */
+body.travel-report {
+    box-sizing: border-box;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 34px 28px 72px;
+    color: #25414a;
+    font-family: "M PLUS Rounded 1c", "Yu Gothic", Meiryo, sans-serif;
+    background:
+        radial-gradient(circle at 92% 4%, #ffe1d2 0, transparent 250px),
+        radial-gradient(circle at 4% 24%, #d8f4ed 0, transparent 280px),
+        #fff8ee;
+}
+
+body.travel-report > h1 {
+    display: inline-block;
+    margin: 0 0 14px;
+    padding: 8px 18px;
+    border: 2px solid #f4c754;
+    border-radius: 999px;
+    background: #ffe99b;
+    color: #79551f;
+    font-size: 13px;
+    letter-spacing: .14em;
+}
+
+body.travel-report > hr {
+    height: 5px;
+    margin: 0 0 22px;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff9179, #ffc95e 45%, #68cdb5);
+}
+
+body.travel-report > h2 {
+    margin: 0 0 22px;
+    padding: 24px 28px;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #26a99f, #67cdb2 65%, #a6df9e);
+    box-shadow: 0 12px 28px rgb(52 137 121 / 18%);
+    color: #fff;
+    font-size: clamp(24px, 4vw, 36px);
+    letter-spacing: .02em;
+}
+
+body.travel-report > h3 {
+    margin: 28px 0 10px;
+    padding-left: 13px;
+    border-left: 6px solid #ff9279;
+    color: #286d70;
+    font-size: 21px;
+}
+
+body.travel-report > p {
+    margin: 10px 0;
+    padding: 13px 17px;
+    border: 1px solid #f1e2d5;
+    border-radius: 14px;
+    background: rgb(255 255 255 / 88%);
+    box-shadow: 0 4px 12px rgb(108 80 54 / 5%);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+body.travel-report > ul {
+    margin: 10px 0 18px;
+    padding: 12px 18px;
+    border: 1px solid #d5eee4;
+    border-radius: 16px;
+    background: #effaf4;
+    list-style: none;
+}
+
+body.travel-report > ul li {
+    position: relative;
+    margin: 7px 0;
+    padding-left: 24px;
+    line-height: 1.7;
+}
+
+body.travel-report > ul li::before {
+    position: absolute;
+    left: 2px;
+    color: #ff8a70;
+    content: "✦";
+}
+
+body.travel-report > a {
+    display: block;
+    margin: 12px 0;
+    padding: 13px 17px;
+    overflow-wrap: anywhere;
+    border-radius: 14px;
+    background: #ff9279;
+    box-shadow: 0 6px 14px rgb(230 112 89 / 18%);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform .18s ease, background-color .18s ease;
+}
+
+body.travel-report > a:hover {
+    transform: translateY(-2px);
+    background: #f47e66;
+}
+
+body.travel-report > pre {
+    max-height: 620px;
+    margin: 12px 0 24px !important;
+    overflow: auto;
+    border: 1px solid #294c5b;
+    border-radius: 18px !important;
+    background: #183541 !important;
+    box-shadow: 0 10px 24px rgb(31 66 77 / 16%);
+    color: #e8f4f4 !important;
+    font-size: 12px !important;
+    line-height: 1.75 !important;
+    scrollbar-color: #75c9b0 #183541;
+}
+
+@media (max-width: 600px) {
+    body.travel-report {
+        padding: 22px 15px 48px;
+    }
+
+    body.travel-report > h2 {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    body.travel-report > h3 {
+        font-size: 18px;
+    }
+
+    body.travel-report > pre {
+        max-height: 480px;
+        padding: 12px !important;
+        font-size: 11px !important;
+    }
+}
+

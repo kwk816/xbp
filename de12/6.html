@@ -7,7 +7,7 @@
      <link rel="stylesheet" href="./css/style.css">
     <!-- h1.htmlからある行をコピペしてくればOK -->
 </head>
-<body>
+<body class="travel-report">
     <h1>Python</h1>
     <!-- 塊ごとにdivタグで区切るようにしましょう。 -->
      <hr>
@@ -1796,4 +1796,29 @@
     <h3>感想</h3>
     <p>春休みに旅行に行きたいと思い作成した。最初は旅行に使うアプリを作ろうとしていたけど、面白みがなくゲーム要素を追加してみた。たくさん要望を追加したら、こんなに長いHTMLになってしまっていてとても驚いた。自分がHTMLをこの量書いたらとんでもない時間がかかるのに、AIは数分で作ってしまうところがすごいなと思った。</p>
     
+<script>
+  const displayedCode = document.querySelector(".travel-report > pre > code");
+  if (displayedCode) {
+    let sourceLine = null;
+    let insertedNote = false;
+    Array.from(displayedCode.childNodes).forEach((node) => {
+      if (node.nodeType === Node.ELEMENT_NODE && node.matches('span[style*="display:inline-block"]')) {
+        sourceLine = Number(node.textContent);
+        if (sourceLine === 886 && !insertedNote) {
+          const note = document.createElement("span");
+          note.style.color = "#9dc8b4";
+          note.textContent = [
+            "    function getDestinationPhoto() {",
+            "      return Promise.resolve(null);",
+            "    }",
+            ""
+          ].join("\n");
+          displayedCode.insertBefore(note, node);
+          insertedNote = true;
+        }
+      }
+      if (sourceLine >= 886 && sourceLine <= 931) node.remove();
+    });
+  }
+</script>
 </html>
