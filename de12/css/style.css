@@ -172,6 +172,17 @@ body.travel-report > pre {
     scrollbar-color: #75c9b0 #183541;
 }
 
+body.travel-report > iframe {
+    display: block;
+    width: min(560px, 100%);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgb(31 66 77 / 16%);
+}
+
 @media (max-width: 600px) {
     body.travel-report {
         padding: 22px 15px 48px;
