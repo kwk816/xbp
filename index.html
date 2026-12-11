@@ -1,23 +1,46 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>XBP_HPsample</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XBPポートフォリオ</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
-<body>
-    <logotohome>
-    <a href="./index.html"><img src="./images/0_XBlogo.png" alt=""></a>
-    </logotohome>
-    <h1>XBP</h1>
-        <h2>かほのXBPポートフォリオ一覧</h2>
-        <!-- このようにするとコードとして認識されない。（メモができる）-->
-        <!--番号付きのリスト-->
-        <ol>
-            <li><a href="./de12/index.html">デザイン演習Ⅰ・Ⅱ</a></li>
-            <li><a href="./digi_fab/index.html">デジタルファブリケーション</a></li>
-        </ol>
-    <br>
+<body class="portfolio-home">
+    <main class="portfolio-shell">
+        <a class="portfolio-logo" href="./index.html" aria-label="XBPホームへ">
+            <img src="./images/0_XBlogo.png" alt="">
+            <span>XBP PORTFOLIO</span>
+        </a>
 
+        <header class="portfolio-hero">
+            <p class="portfolio-eyebrow">MY STUDENT WORKS</p>
+            <h1>かほの<br><span>XBPポートフォリオ</span></h1>
+            <p class="hero-note">授業で学んだこと・作ったものをまとめました！</p>
+            <div class="hero-sticker" aria-hidden="true">きろく</div>
+        </header>
+
+        <section class="portfolio-cards" aria-label="授業一覧">
+            <a class="portfolio-card design-card" href="./de12/index.html">
+                <span class="card-icon" aria-hidden="true">✎</span>
+                <span class="card-number">01</span>
+                <span class="card-copy">
+                    <small>DESIGN LAB</small>
+                    <strong>デザイン演習Ⅰ・Ⅱ</strong>
+                </span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="portfolio-card fab-card" href="./digi_fab/index.html">
+                <span class="card-icon" aria-hidden="true">⚙</span>
+                <span class="card-number">02</span>
+                <span class="card-copy">
+                    <small>DIGITAL FAB</small>
+                    <strong>デジタルファブリケーション</strong>
+                </span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+            </a>
+        </section>
+    </main>
 </body>
 </html>

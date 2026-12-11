@@ -4,51 +4,262 @@
 @import url('https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c:400,700&display=swap&subset=japanese');
 /* フォントを指定したいところで */
 
-logo img{
+* {
+    box-sizing: border-box;
+}
+
+.portfolio-home {
+    min-height: 100vh;
+    margin: 0;
+    color: #203f70;
+    font-family: "M PLUS Rounded 1c", "Yu Gothic", Meiryo, sans-serif;
+    background:
+        radial-gradient(circle, #ffd75a 0 3px, transparent 3.5px) 0 0 / 24px 24px,
+        radial-gradient(circle at 88% 12%, #ffe678 0 100px, transparent 101px),
+        radial-gradient(circle at 8% 82%, #bfe3ff 0 150px, transparent 151px),
+        #fffdf6;
+}
+
+.portfolio-shell {
+    width: min(980px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 24px 0 64px;
+}
+
+.portfolio-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: #2b5792;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-decoration: none;
+}
+
+.portfolio-logo img {
+    width: 50px;
+    height: 50px;
+    padding: 3px;
+    border: 3px solid #ffd84a;
     border-radius: 50%;
-    width: 150px;
-    height: 150px;
-    object-fit: cover; /* 画像のトリミング */
+    background: #fff;
+    box-shadow: 0 4px 12px rgb(62 92 130 / 12%);
+    object-fit: cover;
 }
 
-logotohome img{
-    border-radius: 70%;
-    width: 70px;
-    height: 70px;
-    object-fit: cover; /* 画像のトリミング */
+.portfolio-hero {
+    position: relative;
+    min-height: 290px;
+    overflow: hidden;
+    padding: clamp(34px, 7vw, 62px);
+    border: 3px solid #fff;
+    border-radius: 32px;
+    background: linear-gradient(135deg, #ffde55 0%, #ffc85a 55%, #ff8a70 100%);
+    box-shadow: 0 14px 30px rgb(73 91 145 / 15%);
 }
 
+.portfolio-hero::before,
+.portfolio-hero::after {
+    position: absolute;
+    border-radius: 50%;
+    content: "";
+}
 
+.portfolio-hero::before {
+    right: -45px;
+    bottom: -100px;
+    width: 280px;
+    height: 280px;
+    border: 32px solid rgb(255 255 255 / 35%);
+}
 
-/* ========== common ========== */
-html, body {
-	font-size: 16px;
-	font-family: sans-serif;
-	color: #393939;
-    margin-left: 15px;
-    margin-bottom: 40px;
-	background: #efefef;
+.portfolio-hero::after {
+    top: 38px;
+    right: 20%;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    box-shadow: 42px 28px 0 #70b9eb, -32px 48px 0 #f06c61;
 }
-h1{
-    text-indent: 0em;
+
+.portfolio-eyebrow {
+    display: inline-block;
+    margin: 0;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #fff;
+    color: #dc594e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .16em;
 }
-h2{
-    margin-left: 1em;
-    margin-top: 1em;
+
+.portfolio-hero h1 {
+    position: relative;
+    z-index: 1;
+    margin: 16px 0 8px;
+    color: #fff;
+    font-size: clamp(36px, 7vw, 64px);
+    line-height: 1.08;
+    text-shadow: 0 4px 0 rgb(193 100 71 / 18%);
 }
-h3{
-    margin-left: 2em;
+
+.portfolio-hero h1 span {
+    color: #254f88;
 }
-div{
-    margin-top: 1em;
-    margin-left: 3em;
+
+.hero-note {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    color: #624f39;
+    font-size: 15px;
+    font-weight: 700;
 }
-p{
-    margin-left: 3em;
+
+.hero-sticker {
+    position: absolute;
+    z-index: 2;
+    right: clamp(24px, 8vw, 74px);
+    bottom: 32px;
+    width: 74px;
+    height: 74px;
+    display: grid;
+    place-items: center;
+    border: 3px solid #fff;
+    border-radius: 24px;
+    background: #69b6ec;
+    box-shadow: 0 6px 0 #3d91ca;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    transform: rotate(8deg);
 }
-span.blackback{
-    text-indent: 3em;
-    background: #393939;
-    color: #efefef;
+
+.portfolio-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.portfolio-card {
+    position: relative;
+    min-height: 138px;
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) 28px;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border: 3px solid #fff;
+    border-radius: 24px;
+    color: #244d7d;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgb(62 88 125 / 10%);
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 22px rgb(62 88 125 / 16%);
+}
+
+.design-card {
+    background: #fff0a8;
+}
+
+.fab-card {
+    background: #cfeddf;
+}
+
+.card-icon {
+    display: grid;
+    width: 56px;
+    height: 56px;
+    place-items: center;
+    border: 2px solid #fff;
+    border-radius: 18px;
+    background: #f47e68;
+    box-shadow: 0 5px 0 #dc614f;
+    color: #fff;
+    font-size: 28px;
+}
+
+.fab-card .card-icon {
+    background: #69afd9;
+    box-shadow: 0 5px 0 #4b91b9;
+}
+
+.card-number {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    color: rgb(36 77 125 / 38%);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.card-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card-copy small {
+    color: #df6757;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .14em;
+}
+
+.fab-card .card-copy small {
+    color: #3185a8;
+}
+
+.card-copy strong {
+    font-size: clamp(16px, 2.5vw, 20px);
+    line-height: 1.35;
+}
+
+.card-arrow {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff;
+    color: #df6757;
+    font-weight: 700;
+}
+
+.portfolio-logo:focus-visible,
+.portfolio-card:focus-visible {
+    outline: 3px solid #398bd2;
+    outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+    .portfolio-shell {
+        width: min(100% - 28px, 520px);
+        padding-top: 16px;
+    }
+
+    .portfolio-hero {
+        min-height: 260px;
+        border-radius: 24px;
+    }
+
+    .hero-sticker {
+        right: 22px;
+        bottom: 20px;
+        width: 64px;
+        height: 64px;
+    }
+
+    .portfolio-cards {
+        grid-template-columns: 1fr;
+    }
 }
 

@@ -470,3 +470,123 @@ body.course-home {
     }
 }
 
+/* ========== lively exercise pages ========== */
+body:not(.course-home):not(.travel-report) {
+    min-height: 100vh;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 38px 28px 72px;
+    color: #24445c;
+    font-family: "M PLUS Rounded 1c", "Yu Gothic", Meiryo, sans-serif;
+    background:
+        radial-gradient(circle, #ffc94d 0 2.5px, transparent 3px) 0 0 / 22px 22px,
+        linear-gradient(135deg, #fff9e8 0%, #f1fbf7 100%);
+}
+
+body:not(.course-home):not(.travel-report) > h1 {
+    display: inline-block;
+    margin: 0 0 18px;
+    padding: 12px 22px;
+    border: 3px solid #fff;
+    border-radius: 18px;
+    background: #ffdd4a;
+    box-shadow: 7px 7px 0 #f17965;
+    color: #294d78;
+    font-size: clamp(24px, 5vw, 38px);
+}
+
+body:not(.course-home):not(.travel-report) > hr {
+    height: 7px;
+    margin: 24px 0;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff7664 0 28%, #ffcf48 28% 60%, #72c8b5 60% 100%);
+}
+
+body:not(.course-home):not(.travel-report) > h2 {
+    margin: 28px 0 12px;
+    padding: 10px 16px;
+    border-left: 8px solid #63afd5;
+    border-radius: 0 14px 14px 0;
+    background: #fff;
+    color: #285c82;
+    box-shadow: 0 5px 14px rgb(56 101 120 / 8%);
+}
+
+body:not(.course-home):not(.travel-report) > h3 {
+    margin: 22px 0 8px;
+    color: #df6251;
+    font-size: 19px;
+}
+
+body:not(.course-home):not(.travel-report) > p,
+body:not(.course-home):not(.travel-report) > ul,
+body:not(.course-home):not(.travel-report) > div {
+    margin: 10px 0;
+}
+
+body:not(.course-home):not(.travel-report) > p {
+    padding: 14px 16px;
+    border: 2px solid #fff;
+    border-radius: 16px;
+    background: rgb(255 255 255 / 92%);
+    box-shadow: 0 6px 16px rgb(64 94 105 / 7%);
+    line-height: 1.85;
+}
+
+body:not(.course-home):not(.travel-report) > ul {
+    padding: 14px 18px 14px 42px;
+    border: 2px solid #fff;
+    border-radius: 16px;
+    background: #edf9f4;
+}
+
+body:not(.course-home):not(.travel-report) > a,
+body:not(.course-home):not(.travel-report) p a,
+body:not(.course-home):not(.travel-report) li a {
+    color: #e05e50;
+    font-weight: 700;
+}
+
+body:not(.course-home):not(.travel-report) > img,
+body:not(.course-home):not(.travel-report) > div img,
+body:not(.course-home):not(.travel-report) p img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 10px 10px 0;
+    padding: 7px;
+    border: 3px solid #fff;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 18px rgb(62 92 105 / 12%);
+}
+
+body:not(.course-home):not(.travel-report) > iframe {
+    max-width: 100%;
+    margin: 12px 0;
+    border: 6px solid #fff;
+    border-radius: 20px;
+    box-shadow: 8px 8px 0 #70bfe0;
+}
+
+body:not(.course-home):not(.travel-report) > div {
+    padding: 14px;
+    border-radius: 18px;
+    background: rgb(255 255 255 / 70%);
+}
+
+@media (max-width: 600px) {
+    body:not(.course-home):not(.travel-report) {
+        padding: 24px 16px 48px;
+    }
+
+    body:not(.course-home):not(.travel-report) > h1 {
+        box-shadow: 5px 5px 0 #f17965;
+    }
+
+    body:not(.course-home):not(.travel-report) > iframe {
+        aspect-ratio: 16 / 9;
+        height: auto;
+    }
+}
+

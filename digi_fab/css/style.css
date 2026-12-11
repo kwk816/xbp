@@ -1,185 +1,288 @@
 @charset "utf-8";
 /* 冒頭でimport */
-@import url('https://fonts.googleapis.com/css?family=Raleway:700&display=swap');
 @import url('https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c:400,700&display=swap&subset=japanese');
-/* フォントを指定したいところで */
 
-
-/* おしゃれな英語フォント & 見やすい和文フォント */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Noto+Serif+JP:wght@400;600&display=swap');
-
-/* ========== 全体設定 ========== */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    box-sizing: border-box;
 }
 
-body{
-    background:#f7f6f0;
-    font-family:"Noto Sans JP",sans-serif;
-    overflow-x:hidden;
+.fab-home {
+    min-height: 100vh;
+    margin: 0;
+    color: #234f78;
+    font-family: "M PLUS Rounded 1c", "Yu Gothic", Meiryo, sans-serif;
+    background:
+        radial-gradient(circle at 88% 8%, #ffe77a 0 130px, transparent 131px),
+        radial-gradient(circle at 4% 86%, #d1edfa 0 180px, transparent 181px),
+        #f6fbf9;
 }
 
-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:30px 80px;
+.fab-shell {
+    width: min(1080px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 20px 0 52px;
 }
 
-.logo{
-    font-family:"Yomogi",cursive;
+.fab-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: #2b5792;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-decoration: none;
 }
 
-nav{
-    display:flex;
-    gap:30px;
+.fab-back img {
+    width: 50px;
+    height: 50px;
+    padding: 3px;
+    border: 3px solid #ffd84a;
+    border-radius: 50%;
+    background: #fff;
+    object-fit: cover;
 }
 
-nav a{
-    text-decoration:none;
-    color:#111;
+.fab-layout {
+    display: grid;
+    grid-template-columns: minmax(280px, 38%) 1fr;
+    gap: 18px;
 }
 
-.btn{
-    background:#222;
-    color:white;
-    text-decoration:none;
-    padding:15px 25px;
-    border-radius:999px;
+.fab-sidebar,
+.fab-main {
+    border: 3px solid #fff;
+    border-radius: 28px;
+    box-shadow: 0 12px 28px rgb(55 91 106 / 12%);
 }
 
-.hero{
-    position:relative;
-    min-height:100vh;
-    padding:80px;
+.fab-sidebar {
+    padding: 28px 24px;
+    background: #d8efe8;
 }
 
-.hero h1{
-    font-size:10rem;
-    line-height:0.9;
-    font-weight:900;
-    color:#111;
+.fab-eyebrow {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: #fff;
+    color: #df6453;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .14em;
 }
 
-.catch{
-    margin-top:30px;
-    font-family:"Yomogi",cursive;
-    font-size:2rem;
+.fab-sidebar h1 {
+    margin: 0 0 22px;
+    color: #fff;
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.12;
+    text-shadow: 0 4px 0 rgb(54 125 117 / 18%);
 }
 
-.lead{
-    margin-top:30px;
-    line-height:2;
+.fab-sidebar h1 span {
+    color: #31678b;
 }
 
-.main-btn{
-    display:inline-block;
-    margin-top:35px;
-    padding:18px 40px;
-    background:#222;
-    color:white;
-    text-decoration:none;
-    border-radius:999px;
-    transition:.3s;
+.fab-menu ol {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: fab-link;
 }
 
-.main-btn:hover{
-    transform:translateY(-5px);
+.fab-menu li {
+    counter-increment: fab-link;
 }
 
-.yellow{
-    width:280px;
-    height:200px;
-    background:#F1D552;
-    border-radius:40px;
-    transform:rotate(-15deg);
-
-    position:absolute;
-    left:200px;
-    top:120px;
-    z-index:-1;
+.fab-menu a {
+    display: grid;
+    grid-template-columns: 42px 1fr 20px;
+    align-items: center;
+    min-height: 58px;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 2px solid #fff;
+    border-bottom-width: 5px;
+    border-radius: 16px;
+    background: rgb(255 255 255 / 88%);
+    color: #2c607d;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform .18s ease, background-color .18s ease;
 }
 
-.blue{
-    width:220px;
-    height:180px;
-    background:#6CA9FF;
-    border-radius:50%;
-
-    position:absolute;
-    left:520px;
-    top:320px;
-    z-index:-1;
+.fab-menu a::after {
+    content: "→";
+    color: #e06b58;
 }
 
-/* イラスト */
-
-.person{
-    position:absolute;
-    animation:float 5s ease-in-out infinite;
+.fab-menu a small {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 12px;
+    background: #ffe168;
+    color: #4c6572;
 }
 
-.p1{
-    width:180px;
-    top:80px;
-    left:260px;
+.fab-menu li:nth-child(even) a small {
+    background: #b9dff3;
 }
 
-.p2{
-    width:200px;
-    right:180px;
-    top:120px;
+.fab-menu a:hover {
+    transform: translateX(5px);
+    background: #fff5c2;
 }
 
-.p3{
-    width:230px;
-    right:100px;
-    bottom:70px;
+.fab-main {
+    position: relative;
+    display: grid;
+    min-height: 560px;
+    place-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #73bdd0, #8ed1b7);
 }
 
-/* about */
-
-.about{
-    padding:120px 80px;
+.fab-main::before,
+.fab-main::after {
+    position: absolute;
+    border-radius: 50%;
+    content: "";
 }
 
-.about h2{
-    color:#d4ab00;
+.fab-main::before {
+    top: 28px;
+    right: 28px;
+    width: 90px;
+    height: 90px;
+    border: 18px solid rgb(255 255 255 / 30%);
 }
 
-.about h3{
-    font-size:3rem;
-    margin-top:10px;
+.fab-main::after {
+    left: 26px;
+    bottom: 24px;
+    width: 26px;
+    height: 26px;
+    background: #ffe168;
+    box-shadow: 38px -24px 0 #ff9378, 82px 10px 0 #fff;
 }
 
-.about p{
-    margin-top:25px;
-    line-height:2;
+.fab-message {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    width: 150px;
+    height: 150px;
+    place-items: center;
+    margin: 0;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    background: #ffe168;
+    box-shadow: 0 10px 0 #efad45;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 0 2px 0 rgb(185 111 68 / 18%);
+    transform: rotate(-8deg);
 }
 
-/* アニメーション */
-
-.fade{
-    opacity:0;
-    transform:translateY(50px);
-    transition:1s;
+.fab-back:focus-visible,
+.fab-menu a:focus-visible {
+    outline: 3px solid #398bd2;
+    outline-offset: 3px;
 }
 
-.fade.show{
-    opacity:1;
-    transform:translateY(0);
-}
-
-@keyframes float{
-
-    0%,100%{
-        transform:translateY(0);
+@media (max-width: 760px) {
+    .fab-shell {
+        width: min(100% - 28px, 560px);
     }
 
-    50%{
-        transform:translateY(-15px);
+    .fab-layout {
+        grid-template-columns: 1fr;
     }
 
+    .fab-main {
+        min-height: 500px;
+    }
+
+}
+
+body:not(.fab-home) {
+    min-height: 100vh;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 38px 28px 72px;
+    color: #294d70;
+    font-family: "M PLUS Rounded 1c", "Yu Gothic", Meiryo, sans-serif;
+    background:
+        radial-gradient(circle, #ffc94d 0 2.5px, transparent 3px) 0 0 / 22px 22px,
+        linear-gradient(135deg, #fff9e8 0%, #edf9f5 100%);
+}
+
+body:not(.fab-home) > h1 {
+    display: inline-block;
+    margin: 0 0 18px;
+    padding: 12px 22px;
+    border: 3px solid #fff;
+    border-radius: 18px;
+    background: #ffdd4a;
+    box-shadow: 7px 7px 0 #f17965;
+    color: #294d78;
+    font-size: clamp(24px, 5vw, 38px);
+}
+
+body:not(.fab-home) > hr {
+    height: 7px;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff7664 0 28%, #ffcf48 28% 60%, #72c8b5 60% 100%);
+}
+
+body:not(.fab-home) > h2 {
+    margin: 28px 0 12px;
+    padding: 10px 16px;
+    border-left: 8px solid #63afd5;
+    border-radius: 0 14px 14px 0;
+    background: #fff;
+    color: #285c82;
+    box-shadow: 0 5px 14px rgb(56 101 120 / 8%);
+}
+
+body:not(.fab-home) > h3 {
+    margin: 22px 0 8px;
+    color: #df6251;
+}
+
+body:not(.fab-home) > p {
+    margin: 10px 0;
+    padding: 14px 16px;
+    border: 2px solid #fff;
+    border-radius: 16px;
+    background: rgb(255 255 255 / 92%);
+    box-shadow: 0 6px 16px rgb(64 94 105 / 7%);
+    line-height: 1.85;
+}
+
+body:not(.fab-home) > img,
+body:not(.fab-home) > p img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 10px 10px 0;
+    padding: 7px;
+    border: 3px solid #fff;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 18px rgb(62 92 105 / 12%);
+}
+
+body:not(.fab-home) > div {
+    margin: 10px 0;
 }
